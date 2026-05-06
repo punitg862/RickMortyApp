@@ -6,6 +6,21 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		EEE6DE052FAA21D0005B9EA6 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = EEE6DE042FAA21D0005B9EA6 /* Assets.xcassets */; };
+		EEE6DE3E2FAA21E4005B9EA6 /* RickMortyAppApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = EEE6DE272FAA21E4005B9EA6 /* RickMortyAppApp.swift */; };
+		EEE6DE3F2FAA21E4005B9EA6 /* CharacterRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = EEE6DE352FAA21E4005B9EA6 /* CharacterRepository.swift */; };
+		EEE6DE402FAA21E4005B9EA6 /* FetchCharactersUseCase.swift in Sources */ = {isa = PBXBuildFile; fileRef = EEE6DE372FAA21E4005B9EA6 /* FetchCharactersUseCase.swift */; };
+		EEE6DE412FAA21E4005B9EA6 /* CharacterListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = EEE6DE3B2FAA21E4005B9EA6 /* CharacterListViewModel.swift */; };
+		EEE6DE422FAA21E4005B9EA6 /* NetworkService.swift in Sources */ = {isa = PBXBuildFile; fileRef = EEE6DE2E2FAA21E4005B9EA6 /* NetworkService.swift */; };
+		EEE6DE432FAA21E4005B9EA6 /* CharacterRepositoryImpl.swift in Sources */ = {isa = PBXBuildFile; fileRef = EEE6DE302FAA21E4005B9EA6 /* CharacterRepositoryImpl.swift */; };
+		EEE6DE442FAA21E4005B9EA6 /* Character.swift in Sources */ = {isa = PBXBuildFile; fileRef = EEE6DE332FAA21E4005B9EA6 /* Character.swift */; };
+		EEE6DE452FAA21E4005B9EA6 /* AppContainer.swift in Sources */ = {isa = PBXBuildFile; fileRef = EEE6DE292FAA21E4005B9EA6 /* AppContainer.swift */; };
+		EEE6DE462FAA21E4005B9EA6 /* CharacterDTO.swift in Sources */ = {isa = PBXBuildFile; fileRef = EEE6DE2C2FAA21E4005B9EA6 /* CharacterDTO.swift */; };
+		EEE6DE472FAA21E4005B9EA6 /* CharacterListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EEE6DE3A2FAA21E4005B9EA6 /* CharacterListView.swift */; };
+		EEE6DE482FAA21E4005B9EA6 /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = EEE6DE3D2FAA21E4005B9EA6 /* README.md */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		EEE6DE0B2FAA21D0005B9EA6 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -25,16 +40,23 @@
 
 /* Begin PBXFileReference section */
 		EEE6DDFB2FAA21CD005B9EA6 /* RickMortyAppApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = RickMortyAppApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		EEE6DE042FAA21D0005B9EA6 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		EEE6DE0A2FAA21D0005B9EA6 /* RickMortyAppAppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = RickMortyAppAppTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		EEE6DE142FAA21D0005B9EA6 /* RickMortyAppAppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = RickMortyAppAppUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		EEE6DE272FAA21E4005B9EA6 /* RickMortyAppApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RickMortyAppApp.swift; sourceTree = "<group>"; };
+		EEE6DE292FAA21E4005B9EA6 /* AppContainer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppContainer.swift; sourceTree = "<group>"; };
+		EEE6DE2C2FAA21E4005B9EA6 /* CharacterDTO.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CharacterDTO.swift; sourceTree = "<group>"; };
+		EEE6DE2E2FAA21E4005B9EA6 /* NetworkService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkService.swift; sourceTree = "<group>"; };
+		EEE6DE302FAA21E4005B9EA6 /* CharacterRepositoryImpl.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CharacterRepositoryImpl.swift; sourceTree = "<group>"; };
+		EEE6DE332FAA21E4005B9EA6 /* Character.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Character.swift; sourceTree = "<group>"; };
+		EEE6DE352FAA21E4005B9EA6 /* CharacterRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CharacterRepository.swift; sourceTree = "<group>"; };
+		EEE6DE372FAA21E4005B9EA6 /* FetchCharactersUseCase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FetchCharactersUseCase.swift; sourceTree = "<group>"; };
+		EEE6DE3A2FAA21E4005B9EA6 /* CharacterListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CharacterListView.swift; sourceTree = "<group>"; };
+		EEE6DE3B2FAA21E4005B9EA6 /* CharacterListViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CharacterListViewModel.swift; sourceTree = "<group>"; };
+		EEE6DE3D2FAA21E4005B9EA6 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		EEE6DDFD2FAA21CD005B9EA6 /* RickMortyAppApp */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = RickMortyAppApp;
-			sourceTree = "<group>";
-		};
 		EEE6DE0D2FAA21D0005B9EA6 /* RickMortyAppAppTests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = RickMortyAppAppTests;
@@ -75,7 +97,12 @@
 		EEE6DDF22FAA21CD005B9EA6 = {
 			isa = PBXGroup;
 			children = (
-				EEE6DDFD2FAA21CD005B9EA6 /* RickMortyAppApp */,
+				EEE6DE282FAA21E4005B9EA6 /* App */,
+				EEE6DE2B2FAA21E4005B9EA6 /* Core */,
+				EEE6DE322FAA21E4005B9EA6 /* Data */,
+				EEE6DE392FAA21E4005B9EA6 /* Domain */,
+				EEE6DE3C2FAA21E4005B9EA6 /* Presentation */,
+				EEE6DE3D2FAA21E4005B9EA6 /* README.md */,
 				EEE6DE0D2FAA21D0005B9EA6 /* RickMortyAppAppTests */,
 				EEE6DE172FAA21D0005B9EA6 /* RickMortyAppAppUITests */,
 				EEE6DDFC2FAA21CD005B9EA6 /* Products */,
@@ -92,6 +119,108 @@
 			name = Products;
 			sourceTree = "<group>";
 		};
+		EEE6DE282FAA21E4005B9EA6 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				EEE6DE042FAA21D0005B9EA6 /* Assets.xcassets */,
+				EEE6DE272FAA21E4005B9EA6 /* RickMortyAppApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		EEE6DE2A2FAA21E4005B9EA6 /* DI */ = {
+			isa = PBXGroup;
+			children = (
+				EEE6DE292FAA21E4005B9EA6 /* AppContainer.swift */,
+			);
+			path = DI;
+			sourceTree = "<group>";
+		};
+		EEE6DE2B2FAA21E4005B9EA6 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				EEE6DE2A2FAA21E4005B9EA6 /* DI */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		EEE6DE2D2FAA21E4005B9EA6 /* DTOs */ = {
+			isa = PBXGroup;
+			children = (
+				EEE6DE2C2FAA21E4005B9EA6 /* CharacterDTO.swift */,
+			);
+			path = DTOs;
+			sourceTree = "<group>";
+		};
+		EEE6DE2F2FAA21E4005B9EA6 /* Network */ = {
+			isa = PBXGroup;
+			children = (
+				EEE6DE2E2FAA21E4005B9EA6 /* NetworkService.swift */,
+			);
+			path = Network;
+			sourceTree = "<group>";
+		};
+		EEE6DE312FAA21E4005B9EA6 /* Repositories */ = {
+			isa = PBXGroup;
+			children = (
+				EEE6DE302FAA21E4005B9EA6 /* CharacterRepositoryImpl.swift */,
+			);
+			path = Repositories;
+			sourceTree = "<group>";
+		};
+		EEE6DE322FAA21E4005B9EA6 /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				EEE6DE2D2FAA21E4005B9EA6 /* DTOs */,
+				EEE6DE2F2FAA21E4005B9EA6 /* Network */,
+				EEE6DE312FAA21E4005B9EA6 /* Repositories */,
+			);
+			path = Data;
+			sourceTree = "<group>";
+		};
+		EEE6DE342FAA21E4005B9EA6 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				EEE6DE332FAA21E4005B9EA6 /* Character.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		EEE6DE362FAA21E4005B9EA6 /* Repositories */ = {
+			isa = PBXGroup;
+			children = (
+				EEE6DE352FAA21E4005B9EA6 /* CharacterRepository.swift */,
+			);
+			path = Repositories;
+			sourceTree = "<group>";
+		};
+		EEE6DE382FAA21E4005B9EA6 /* UseCases */ = {
+			isa = PBXGroup;
+			children = (
+				EEE6DE372FAA21E4005B9EA6 /* FetchCharactersUseCase.swift */,
+			);
+			path = UseCases;
+			sourceTree = "<group>";
+		};
+		EEE6DE392FAA21E4005B9EA6 /* Domain */ = {
+			isa = PBXGroup;
+			children = (
+				EEE6DE342FAA21E4005B9EA6 /* Models */,
+				EEE6DE362FAA21E4005B9EA6 /* Repositories */,
+				EEE6DE382FAA21E4005B9EA6 /* UseCases */,
+			);
+			path = Domain;
+			sourceTree = "<group>";
+		};
+		EEE6DE3C2FAA21E4005B9EA6 /* Presentation */ = {
+			isa = PBXGroup;
+			children = (
+				EEE6DE3A2FAA21E4005B9EA6 /* CharacterListView.swift */,
+				EEE6DE3B2FAA21E4005B9EA6 /* CharacterListViewModel.swift */,
+			);
+			path = Presentation;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -106,9 +235,6 @@
 			buildRules = (
 			);
 			dependencies = (
-			);
-			fileSystemSynchronizedGroups = (
-				EEE6DDFD2FAA21CD005B9EA6 /* RickMortyAppApp */,
 			);
 			name = RickMortyAppApp;
 			packageProductDependencies = (
@@ -212,6 +338,8 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				EEE6DE482FAA21E4005B9EA6 /* README.md in Resources */,
+				EEE6DE052FAA21D0005B9EA6 /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -236,6 +364,16 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				EEE6DE3E2FAA21E4005B9EA6 /* RickMortyAppApp.swift in Sources */,
+				EEE6DE3F2FAA21E4005B9EA6 /* CharacterRepository.swift in Sources */,
+				EEE6DE402FAA21E4005B9EA6 /* FetchCharactersUseCase.swift in Sources */,
+				EEE6DE412FAA21E4005B9EA6 /* CharacterListViewModel.swift in Sources */,
+				EEE6DE422FAA21E4005B9EA6 /* NetworkService.swift in Sources */,
+				EEE6DE432FAA21E4005B9EA6 /* CharacterRepositoryImpl.swift in Sources */,
+				EEE6DE442FAA21E4005B9EA6 /* Character.swift in Sources */,
+				EEE6DE452FAA21E4005B9EA6 /* AppContainer.swift in Sources */,
+				EEE6DE462FAA21E4005B9EA6 /* CharacterDTO.swift in Sources */,
+				EEE6DE472FAA21E4005B9EA6 /* CharacterListView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -413,12 +551,16 @@
 				PRODUCT_BUNDLE_IDENTIFIER = com.PunitGupta.RickMortyAppApp;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Debug;
 		};
@@ -445,12 +587,16 @@
 				PRODUCT_BUNDLE_IDENTIFIER = com.PunitGupta.RickMortyAppApp;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Release;
 		};
